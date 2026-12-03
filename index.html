@@ -692,7 +692,7 @@ section{position:relative}
     <h2 class="h2 eng">مكان الحفل</h2>
     <div class="orn"><i></i><b></b><i></i></div>
     <svg class="vart" id="vart" viewBox="0 0 400 200" role="img" aria-label="رسم لواجهة قاعة الحفل"></svg>
-    <div class="vname"><svg class="eico"><use href="#i-pin"/></svg><div class="eng">قاعة الاحتفال</div></div>
+    <div class="vname"><svg class="eico"><use href="#i-pin"/></svg><div class="eng">قاعة قصر الكريستال</div></div>
     <div class="center"><a class="btn-e" id="map" href="https://maps.app.goo.gl/zKuLPzRHyc8kjikY9?g_st=iw" target="_blank" rel="noopener">افتح الموقع على الخريطة</a></div>
   </section>
 
@@ -1260,7 +1260,7 @@ var LINKS=[];
 $('lk-go').addEventListener('click',function(){
   var out=$('lk-out'),rows=$('lk-in').value.split('\n'),i;out.textContent='';LINKS=[];
   rows.forEach(function(r){r=r.trim();if(!r)return;var pr=1;var nm=cleanName(r);if(!nm)return;
-    var link=base()+'#g='+mkToken(nm,pr),msg='حياكم الله 🤍\nيسعدنا حضوركم حفل زفاف أسيل.\nهذه بطاقة دخولكم الخاصة، أبرزوها عند المدخل:\n'+link;LINKS.push(nm+'\t'+link);
+    var link=base()+'#g='+mkToken(nm,pr),msg='  🤍\nيسعدنا حضوركم حفل زفاف أسيل.\nهذه بطاقة دخولكم الخاصة، أبرزوها عند المدخل:\n'+link;LINKS.push(nm+'\t'+link);
     var d=el('div','lkr'),sp=el('span','lkn',nm),cp=el('button','btn-e','نسخ'),wa=el('a','btn-e','واتساب');cp.type='button';
     cp.addEventListener('click',function(){copy(link,function(ok){cp.textContent=ok?'تم':'حدّد يدويًا'})});wa.href='https://wa.me/?text='+encodeURIComponent(msg);wa.target='_blank';wa.rel='noopener';
     d.appendChild(sp);d.appendChild(cp);d.appendChild(wa);out.appendChild(d)});
